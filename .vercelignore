@@ -1,0 +1,13 @@
+# Só o necessário para o build vai para a Vercel
+node_modules
+.next
+.env*
+*.tsbuildinfo
+AGENTS.md
+/scripts
+
+# Arquivos pessoais
+/*.pdf
+/*.png
+/*.jpg
+/*.jpeg
